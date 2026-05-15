@@ -1,0 +1,17 @@
+[package]
+name = "jmin-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["Lotte R."]
+license = "MIT"
+description = "Order preserving JSON minifier"
+
+[lib]
+name = "jmin"
+path = "src/lib.rs"
+
+[[bin]]
+name = "jmin"
+path = "src/main.rs"
+
+[dependencies]
