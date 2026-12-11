@@ -14,6 +14,12 @@ fn preserves_key_order() {
 }
 
 #[test]
+fn keeps_duplicate_keys() {
+    let source = "{\"id\": 1, \"id\": 2}";
+    assert_eq!(minify(source).unwrap(), "{\"id\":1,\"id\":2}");
+}
+
+#[test]
 fn keeps_number_spelling() {
     let source = "[1.50, 1e3, -0.25]";
     assert_eq!(minify(source).unwrap(), "[1.50,1e3,-0.25]");
